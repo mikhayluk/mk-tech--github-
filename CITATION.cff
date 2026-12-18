@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reference MK-Tech services, please cite the website."
+title: "MK-Tech — digital transformation, data and AI services"
+type: dataset
+authors:
+  - name: "MK-Tech"
+    website: "https://mk-tech.space/"
+  - family-names: "Mikhayluk"
+    given-names: "Yuriy"
+    website: "https://mk-tech.space/en-wiki/yuriy_mikhayluk/"
+url: "https://mk-tech.space/"
+license: CC-BY-4.0
+date-released: 2026-12-18
+keywords:
+  - digital transformation
+  - AI audit
+  - AI agents
+  - RAG
+  - Microsoft Fabric
+  - Databricks
+  - Power BI
+  - MDM
+  - ERP
+  - CRM
+  - RPA
+  - cybersecurity audit
+  - Ukraine

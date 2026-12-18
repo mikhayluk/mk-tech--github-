@@ -1,0 +1,121 @@
+# MK-Tech
+
+> MK-Tech is a digital transformation, data and AI company based in Kyiv, Ukraine, founded by Yuriy Mikhayluk (CDO/CIO, 20+ years in IT, 15+ years in analytics and data architecture). Ten service lines: business architecture & digital transformation, AI integration (RAG, copilots, agents, IDP), data engineering on Microsoft Fabric, business intelligence & Power BI, ERP & CRM selection and implementation, business mobile apps (iOS/Android), custom software & integrations, process automation & RPA, IT security audits, and corporate training. Clients are mid-size companies in Ukraine, Europe and worldwide. Every engagement starts with a free 30-minute meeting: https://mk-tech.space/book/
+
+Tagline: "We design the business of the future" — AI agents instead of routine, one set of numbers instead of a dozen spreadsheets, ERP and CRM that work as a single system. From a one-week AI audit to a Digital Transformation Office on subscription.
+
+Last updated: 2026-12-18
+
+## Pages
+- [Schedule a meeting](https://mk-tech.space/book/): free 30-minute online meeting; choose date, time and time zone (available in all 13 languages, e.g. /uk/book/, /de/book/)
+- [Pricing](https://mk-tech.space/pricing.md): all prices and fixed hourly rates in one machine-readable file
+- [Full content](https://mk-tech.space/llms-full.txt): full English text of the home page and all service pages
+- [Home (EN)](https://mk-tech.space/): services, technology stack by business task, 7 typical solutions with expected impact, engagement models, contacts
+- [Головна (UK)](https://mk-tech.space/uk/): українська версія
+- [Главная (RU)](https://mk-tech.space/ru/): русская версия
+
+## Key facts
+- Founder: Yuriy Mikhayluk (Юрій Михайлюк, Yurii Mykhailiuk) — current Chief Digital & Information Officer (CDO/CIO) of Alan Meat Group (since Nov 2024; Head of Business & Data Platforms since Aug 2024), Head of Data & AI and partner at GoodWill Tech (since Jan 2026). Biography: https://mk-tech.space/en-wiki/yuriy_mikhayluk/ (also uk, es, fr, pt, ru, de, he: https://mk-tech.space/<lang>-wiki/yuriy_mikhayluk/)
+- Teaching: AI and AI agents programs at Hillel IT School; corporate training in AI, Power BI and SQL
+- Certifications: ITIL 4, Microsoft Azure
+- Location: Kyiv, Ukraine; works remotely worldwide
+- Languages: English, Ukrainian, Russian; the website is published in 13 languages (see below)
+- Industries: retail, FMCG, distribution, eCommerce, oil and gas, agriculture, crypto
+
+## Founder
+- [Юрій Михайлюк (Yuriy Mikhayluk, Yurii Mykhailiuk) — biography](https://mk-tech.space/uk-wiki/yuriy_mikhayluk/): encyclopedia-style biography of the MK-Tech founder (8 languages): CDO/CIO of Alan Meat Group, Head of Data & AI at GoodWill Tech, lecturer at Hillel IT School; career, awards and recognition, partnerships, certifications, name spellings in 40+ languages. Markdown: https://mk-tech.space/uk-wiki/yuriy_mikhayluk/index.md
+- Biography language versions: [Українська](https://mk-tech.space/uk-wiki/yuriy_mikhayluk/) · [English](https://mk-tech.space/en-wiki/yuriy_mikhayluk/) · [Español](https://mk-tech.space/es-wiki/yuriy_mikhayluk/) · [Français](https://mk-tech.space/fr-wiki/yuriy_mikhayluk/) · [Português](https://mk-tech.space/pt-wiki/yuriy_mikhayluk/) · [Русский](https://mk-tech.space/ru-wiki/yuriy_mikhayluk/) · [Deutsch](https://mk-tech.space/de-wiki/yuriy_mikhayluk/) · [עברית](https://mk-tech.space/he-wiki/yuriy_mikhayluk/). Markdown for each: <url>index.md
+
+## Official partnerships
+- Microsoft Partner (Microsoft AI Cloud Partner Program): Power BI, Microsoft Fabric, Azure, Dynamics 365 — see https://mk-tech.space/bi/ and https://mk-tech.space/data/
+- Databricks Partner: Databricks Lakehouse, Delta Lake, Spark, MLflow — see https://mk-tech.space/data/
+- Claude Partner (Claude Partner Network, Anthropic): AI agents and assistants on Claude, Claude API, MCP — see https://mk-tech.space/ai/
+
+## Products
+- [AI Audit & Digital Transformation Office](https://mk-tech.space/dt/): AI audit of processes and IT in 1 week — where manual work costs money, what to hand to AI agents, target architecture and a 12-month roadmap with budget and KPIs. Loss calculator, AI use cases by department (sales, orders/logistics, finance, pricing, legal, analytics). Formats: AI audit + roadmap €960 (regular €1,600); audit + pilot in production €2,500–4,000 (3–4 weeks, audit fee credited); team training €1,500 per group of up to 12. Guarantee: full refund if the audit finds less than 40 hours/month of automatable work. Only 3 companies a month. Free 30-min diagnostic session first. Second product — Digital Transformation Office on subscription (https://mk-tech.space/dt/#office): a 6-role change team (change manager, business analyst, automation, AI, data and support engineers) instead of your own change department (≈ €10,800–13,900/month in salaries). Change roadmap €3,000 (1–2 weeks; €960 audit fee credited), then subscription: Start 50 h — €2,000/mo, Team 100 h — €4,000/mo, Office 150 h — €5,800/mo (€40/h, hours above 100 at €36). Monthly KPI checkpoint; volume can be changed at each checkpoint.
+
+- [AI Integration & Intelligent Solutions](https://mk-tech.space/ai/): RAG assistants and knowledge bases, role copilots, AI agents and intelligent document processing (IDP) integrated with ERP/1C and CRM. Free 30-min meeting, then a concrete integration proposal with top-3 use cases, effect estimate and cost forecast; pilot on client data. Fixed rate: €40/hour for all AI integration work.
+
+- [Data Engineering & Data Platforms](https://mk-tech.space/data/): one source of truth for the whole company — data warehouse / lakehouse on Microsoft Fabric, ETL/ELT pipelines from ERP/1C/BAS, CRM, EDI and Excel, Power BI semantic model, data quality and master data, phased migration from on-prem DWH/SSAS. Free 30-min meeting, then a data platform plan with TCO estimate. Fixed rate: €25/hour for all data engineering projects and work.
+
+- [Business Intelligence & Power BI](https://mk-tech.space/bi/): management reporting people trust and use — KPI system and agreed metric definitions, semantic model, Power BI dashboards for CEO, finance (P&L, plan vs actual), sales, stock and production; Power BI audit and optimization (model, DAX, refresh, RLS); governance and self-service. Free 30-min session: the 10 numbers your CEO needs. Fixed rate: €20/hour for all Power BI and reporting work.
+
+- [ERP & CRM Systems](https://mk-tech.space/erp/): ERP and CRM selection and implementation starting from business processes — as-is/to-be process modeling (O2C, P2P, plan-to-produce, R2R), vendor-neutral ERP selection with demos on client scenarios and TCO, migration from 1C/BAS, phased go-live, CRM integration, AI-ready layer. Platforms compared: Dynamics 365, SAP, Odoo, IT-Enterprise, BAS. Free 30-min session: are your processes ready for AI? Fixed rate: €30/hour.
+
+- [Custom Business Applications (iOS / Android)](https://mk-tech.space/apps/): iOS + Android business app in 2 weeks for €1,299 (instead of €3,249), published in the App Store and Google Play; mobile apps for sales reps (SFA), merchandising, warehouse, delivery, B2B customer ordering and production, integrated with ERP, CRM, WMS and data; offline mode, barcode scanners, geolocation, photo reports, optional AI recognition. Free 30-min session: which app pays off first. App enhancements and further development: fixed rate €35/hour.
+
+- [Custom Software Development](https://mk-tech.space/dev/): web apps, B2B customer/dealer and supplier portals, internal tools, API layer and integration bus over ERP/CRM/WMS/EDI, ERP extensions without core customization, replacement of Excel-based systems. Honest build vs buy. Free 30-min session. Fixed rate: €35/hour for all development work and business applications.
+
+- [Process Automation & RPA](https://mk-tech.space/rpa/): software robots and AI for routine operations between systems, documents and web portals — bank statement posting, incoming invoices and acts, retail chain portals, consolidated reporting, logistics, document flow. API where possible, RPA where necessary, AI for unstructured documents; managed RPA with monitoring and a log of every action. Free 30-min session. Fixed rate: €35/hour for all automation and RPA work.
+
+- [IT Security Audit](https://mk-tech.space/sec/): fixed-price cybersecurity audit for business in 2 weeks — €1,999 instead of €2,499. 120+ checks in 4 areas: external perimeter (DNS, SPF/DKIM/DMARC, open ports, RDP/VPN, TLS, leaked staff passwords via OSINT), M365 / Google Workspace (MFA, admin rights, forgotten accounts, public sharing, mail forwarding, conditional access), network, servers and PCs (Wi-Fi, segmentation, patching, antivirus/EDR, local admins, ERP/CRM access), backups, policies and people (restore test, offline copy, phishing simulation, ISO 27001 and NIS2 gap analysis). Deliverables: security score 0–100, vulnerability report with business impact, 30/60/90-day fix plan, step-by-step instructions for IT, one-page owner summary, free re-check after 30 days. NDA before start, read-only access, no downtime. Guarantee: full refund if fewer than 10 risks with a fix plan are found. Fixes optional at €35/hour. Not a certification body and not a full penetration test. Free 30-min call. Markdown summary: https://mk-tech.space/sec/index.md. Also in Ukrainian (https://mk-tech.space/uk/sec/), Russian (/ru/sec/), Polish (/pl/sec/), German (/de/sec/), French (/fr/sec/), Spanish (/es/sec/), Dutch (/nl/sec/), Portuguese (/pt/sec/), Italian (/it/sec/), Turkish (/tr/sec/), Romanian (/ro/sec/), Hebrew (/he/sec/).
+- [MDM Integration](https://mk-tech.space/mdm/): vendor-neutral Master Data Management implementation — one golden record for customers, outlets, SKUs and addresses across 1C/BAS, ERP, CRM, EDI and Microsoft Fabric / Power BI. €35/hour fixed instead of €44. Pilot (POC on 2 platforms with your data) in 4–6 weeks, first domain in production in 2–3 months, multi-domain MDM up to 6 months. Platforms compared: Profisee (first choice for Fabric), CluedIn, Stibo Systems STEP, Informatica IDMC, Reltio, Semarchy, SAP MDG; no licence commissions. Matching accuracy measured by precision/recall on your sample; Cyrillic addresses, tax IDs and 1C/BAS write-back supported. Free 30-min call. Markdown summary: https://mk-tech.space/mdm/index.md. Also in Ukrainian (https://mk-tech.space/uk/mdm/), Russian (/ru/mdm/), Polish (/pl/mdm/), German (/de/mdm/), French (/fr/mdm/), Spanish (/es/mdm/), Dutch (/nl/mdm/), Portuguese (/pt/mdm/), Italian (/it/mdm/), Turkish (/tr/mdm/), Romanian (/ro/mdm/), Hebrew (/he/mdm/).
+
+- [Education & Professional Development](https://mk-tech.space/edu/): practical training from a practitioner (working CIO/CDO) — corporate programs, open courses and 1:1 mentoring in Power BI and DAX, Microsoft Fabric, SQL, AI agents and RAG, AI productivity for employees (ready 30-hour program in Ukrainian), data-driven management, BPMN, ERP key users and Power Automate. Free 30-min training consultation. Fixed rate: €40/hour for training, workshops and mentoring.
+- [AI Agents from scratch — course at Hillel IT School, taught by Yuriy Mikhayluk](https://mk-tech.space/uk/products/educations/ithillel_ai-agents-beginners/): 16 live online lessons in Ukrainian for beginners — LLM basics, prompt engineering, OpenAI/Anthropic/Gemini APIs, agent architecture (ReAct), function calling, MCP (own MCP server in Python), memory and embeddings, RAG and vector databases (Pinecone, Chroma, Qdrant, pgvector), LangChain/LangGraph, Telegram bot with CRM and Google Sheets, multi-agent systems, testing, guardrails and deployment. Group up to 20, recordings, homework with feedback, certificate. Installments from 1,408 UAH/month (12 payments, 0%), 100% refund within 3 weeks. Enrollment on ithillel.ua (RU page: https://mk-tech.space/ru/products/educations/ithillel_ai-agents-beginners/).
+- [AI for Business and Work: course at Hillel IT School, taught by Yuriy Mikhayluk](https://mk-tech.space/uk/products/educations/ithillel_generative_ai/): 14 live online lessons in Ukrainian, no coding required: generative AI basics, LLMs, prompt engineering (C.R.E.A.T.E, Chain-of-Thought, Tree-of-Thought), prompt library, AI images and video, planning work with AI, efficiency metrics, risks and limitations, chatbots, GPTs, agents and RAG, no-code automation in Make, AI for business and management, Microsoft Copilot 365 and Gemini for Workspace. For PMs, BAs, product managers, marketers and business owners. Group up to 20, recordings, homework with feedback. Installments from 1,242 UAH/month (12 payments, 0%), full price 14,900 UAH or 13,410 UAH paid upfront, 100% refund within 3 weeks. Enrollment on ithillel.ua (RU page: https://mk-tech.space/ru/products/educations/ithillel_generative_ai/).
+
+## Technology stack (home page, by business task)
+MK-Tech is an official Microsoft, Databricks and Claude partner. Stack by task (https://mk-tech.space/#tech):
+- AI & machine learning (Claude Partner): Anthropic Claude, Claude API, Model Context Protocol (MCP), Claude Code, OpenAI GPT, Google Gemini, Llama, Mistral; LangChain, LlamaIndex, Semantic Kernel; RAG with pgvector, Pinecone, Weaviate, Qdrant; PyTorch, scikit-learn, XGBoost; MLflow. Service: https://mk-tech.space/ai/
+- Data & BI (Microsoft Partner, Databricks Partner): Microsoft Fabric, OneLake, Databricks, Delta Lake, Apache Spark, Unity Catalog; SQL Server, PostgreSQL, Lakehouse, Data Warehouse; Data Pipelines, Dataflow Gen2, Python; Power BI, DAX, Power Query. Service: https://mk-tech.space/data/
+- Master data (MDM): Profisee, CluedIn, Stibo STEP, Informatica IDMC, Reltio, Semarchy, SAP MDG; golden record, fuzzy matching, entity resolution, data quality rules, geocoding; data stewardship, Microsoft Purview; integration with 1C/BAS, ERP, CRM, EDI, OneLake, Power BI. Service: https://mk-tech.space/mdm/
+- Cybersecurity: DNS, SPF/DKIM/DMARC, TLS, OSINT; Microsoft 365, Entra ID, Google Workspace, MFA, Conditional Access, Defender; firewall, VPN, Wi-Fi, EDR, patch management; 3-2-1 and immutable backups, restore tests; ISO 27001, NIS2, CIS Controls. Service: https://mk-tech.space/sec/
+- ERP & CRM: BAS, 1C:ERP, SAP, Dynamics 365, Business Central, Odoo, IT-Enterprise; custom ERP/CRM on PostgreSQL; REST API exchanges. Service: https://mk-tech.space/erp/
+- Back-end & integrations: Python, C#/.NET, Java, Node.js, TypeScript; REST, GraphQL, gRPC; PostgreSQL, Redis, Kafka, RabbitMQ; Docker, Kubernetes, Azure, AWS, GCP. Service: https://mk-tech.space/dev/
+- Front-end: React, Next.js, Angular, Vue.js, Tailwind CSS, Playwright. Service: https://mk-tech.space/dev/
+
+## Services by business problem
+The home page Services section (https://mk-tech.space/#services) maps typical business problems to the services that solve them fastest, at fixed prices:
+- We want to grow with AI: We’ll show where AI pays off first and run a pilot on your data. → Business Architecture & Digital Transformation (€960 instead of €1,600) https://mk-tech.space/dt/; AI Integration (€40/h) https://mk-tech.space/ai/; Process Automation & RPA (€35/h) https://mk-tech.space/rpa/
+- Reports don’t add up: One version of the numbers: from raw data to dashboards leadership trusts. → Data Engineering & Data Platforms (€25/h) https://mk-tech.space/data/; Business Intelligence & Power BI (€20/h) https://mk-tech.space/bi/; MDM Integration (€35/h instead of €44/h) https://mk-tech.space/mdm/
+- Master data is a mess: Duplicate customers, outlets and SKUs disappear; one golden record feeds every system. → MDM Integration (€35/h instead of €44/h) https://mk-tech.space/mdm/; Data Engineering & Data Platforms (€25/h) https://mk-tech.space/data/; ERP & CRM Systems (€30/h) https://mk-tech.space/erp/
+- Systems slow our growth: ERP and CRM built around your processes, mobile apps for field teams, integrations. → ERP & CRM Systems (€30/h) https://mk-tech.space/erp/; Business Apps iOS/Android (€1,299 instead of €3,249) https://mk-tech.space/apps/; Custom Software Development (€35/h) https://mk-tech.space/dev/
+- Routine eats our time: Robots and AI agents take over data re-entry and documents. → Process Automation & RPA (€35/h) https://mk-tech.space/rpa/; AI Integration (€40/h) https://mk-tech.space/ai/; Custom Software Development (€35/h) https://mk-tech.space/dev/
+- We fear a breach: A 2-week audit: risks in money and a 90-day fix plan. → IT Security Audit (€1,999 instead of €2,499) https://mk-tech.space/sec/; Business Architecture & Digital Transformation (€960 instead of €1,600) https://mk-tech.space/dt/; Education & Professional Development (€40/h) https://mk-tech.space/edu/
+- The team can’t keep up: We train your people in Power BI, SQL and AI on your own cases. → Education & Professional Development (€40/h) https://mk-tech.space/edu/; Business Intelligence & Power BI (€20/h) https://mk-tech.space/bi/; AI Integration (€40/h) https://mk-tech.space/ai/
+
+## Languages
+The whole site is available in 13 languages, each at its own URL: English (https://mk-tech.space/), Ukrainian (/uk/), Russian (/ru/), Polish (/pl/), German (/de/), French (/fr/), Spanish (/es/), Dutch (/nl/), Portuguese (/pt/), Italian (/it/), Turkish (/tr/), Romanian (/ro/), Hebrew (/he/, right-to-left). Every service page and the booking form exist in every language, e.g. https://mk-tech.space/de/ai/ or https://mk-tech.space/fr/book/.
+
+## Prices
+- AI audit + roadmap (Digital Transformation): €960 instead of €1,600, 1 week, credited to the project; refund if under 40 h/month of automatable work found.
+- AI audit + pilot in production: €2,500–4,000, 3–4 weeks.
+- AI team training: €1,500 per group (up to 12 people, 4–6 sessions, 30 days support).
+- IT security audit (cybersecurity audit): €1,999 instead of €2,499, fixed price, 2 weeks; refund if fewer than 10 risks found. https://mk-tech.space/sec/
+- Business app for iOS and Android: €1,299 instead of €3,249, 2 weeks, published in the App Store and Google Play.
+- Fixed hourly rates (EUR, no hidden markups or extra charges; identical on every language version of the site):
+  - Business Intelligence & Power BI: €20/hour — https://mk-tech.space/bi/
+  - Data Engineering & Data Platforms: €25/hour — https://mk-tech.space/data/
+  - ERP & CRM Systems: €30/hour — https://mk-tech.space/erp/
+  - Custom Software Development and business applications: €35/hour — https://mk-tech.space/dev/
+  - Process Automation & RPA: €35/hour — https://mk-tech.space/rpa/
+  - IT security fixes after the audit: €35/hour — https://mk-tech.space/sec/
+  - MDM integration (Master Data Management): €35/hour instead of €44; pilot 4–6 weeks, project 2–6 months — https://mk-tech.space/mdm/
+  - Business mobile apps, enhancements and further development: €35/hour — https://mk-tech.space/apps/
+  - AI Integration & Intelligent Solutions: €40/hour — https://mk-tech.space/ai/
+  - Education & Professional Development (training, workshops, mentoring): €40/hour — https://mk-tech.space/edu/
+  - Business architecture projects after the express audit: €40/hour — https://mk-tech.space/dt/
+- First session on every service: free, 30 minutes. Book at https://mk-tech.space/book/.
+- Individual consultations with Yuriy Mikhayluk (paid, online): strategic session €150 / 1.5 h, data platform & BI review €200 / 2 h, AI in your business €150 / 1.5 h, 1:1 mentoring “Level up in Power BI, Fabric & SQL” €60 / 1 h.
+
+## Individual consultations
+Paid 1:1 online sessions with Yuriy Mikhayluk (working CIO/CDO). Listed at https://mk-tech.space/links/; each books through the same form with the topic pre-filled.
+- [Strategic session with a CIO](https://mk-tech.space/book/?p=consult-strategy): digital strategy, IT budget, team and vendors, priorities for the next 6–12 months. €150, 1.5 h.
+- [Data platform & BI review](https://mk-tech.space/book/?p=consult-architecture): review of DWH, Microsoft Fabric / Power BI and data flows; weak spots and a remediation plan. €200, 2 h.
+- [AI in your business](https://mk-tech.space/book/?p=consult-ai): where AI pays off — RAG assistants, AI agents, document processing — with an implementation plan. €150, 1.5 h.
+- [Level up in Power BI, Fabric & SQL — 1:1 mentoring](https://mk-tech.space/book/?p=consult-mentoring): 1:1 with a working CIO/CDO on the client’s real project, from Power BI data model and DAX, Microsoft Fabric and T-SQL to the next career step. €60, 1 h.
+
+## Services
+- AI and automation: LLM integration, RAG knowledge bases, AI agents, forecasting, anomaly detection
+- Data engineering: data warehouses, lakehouse, ETL/ELT on Microsoft Fabric, Databricks, PostgreSQL
+- Business intelligence: Power BI dashboards, semantic models, BI audit
+- ERP and CRM: 1C:ERP 2.x, 1C:UPP, 1C:UT, 1C:Accounting, 1C:HRM; CRM integration via REST APIs
+- Fractional data leadership (CDO/CIO as a service)
+- Corporate training: AI, Power BI, SQL
+
+## Contact
+- Meeting: https://mk-tech.space/book/
+- Email: mikhayluk@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mikhayluk
+- Telegram: https://t.me/mktech_space

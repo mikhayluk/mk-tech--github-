@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Book a free 30-minute meeting
+    url: https://mk-tech.space/book/
+    about: The fastest way to discuss your project with MK-Tech.
+  - name: Prices
+    url: https://mk-tech.space/pricing.md
+    about: All fixed prices and hourly rates.

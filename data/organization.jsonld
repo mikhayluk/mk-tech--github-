@@ -1,0 +1,185 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "MK-Tech",
+  "url": "https://mk-tech.space/",
+  "slogan": "We design the business of the future",
+  "alternateName": [
+    "Проєктуємо бізнес майбутнього",
+    "Проектируем бизнес будущего"
+  ],
+  "description": "Digital transformation, data and AI company: express AI audit, Digital Transformation Office on subscription, AI agents and RAG, Microsoft Fabric and Databricks data platforms, Power BI, ERP/CRM, MDM, RPA, mobile apps, IT security audits and corporate training.",
+  "logo": "https://mk-tech.space/logo-512.png",
+  "image": "https://mk-tech.space/og-image-v3.png",
+  "founder": {
+    "@type": "Person",
+    "name": "Yuriy Mikhayluk",
+    "alternateName": [
+      "Юрій Михайлюк",
+      "Юрий Михайлюк",
+      "Yurii Mykhailiuk"
+    ],
+    "jobTitle": "CDO/CIO",
+    "url": "https://mk-tech.space/en-wiki/yuriy_mikhayluk/",
+    "sameAs": [
+      "https://www.linkedin.com/in/mikhayluk/"
+    ]
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kyiv",
+    "addressCountry": "UA"
+  },
+  "areaServed": [
+    "Ukraine",
+    "Europe",
+    "Worldwide"
+  ],
+  "knowsLanguage": [
+    "en",
+    "uk",
+    "ru"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/mikhayluk/",
+    "https://t.me/mktech_space"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "MK-Tech services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Express AI Audit, Business Architecture & IT Strategy",
+        "description": "In one week: map of processes and systems, cost of manual work in money, what to hand over to AI agents and automation, a 12-month roadmap with budget and KPIs.",
+        "url": "https://mk-tech.space/dt/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€960 (regular €1,600) · 1 week · money-back guarantee"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Digital Transformation Office on Subscription",
+        "description": "A change team as a service (6 roles): finds where change pays off, implements it and trains people; monthly KPI checkpoint.",
+        "url": "https://mk-tech.space/dt/#office",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "Roadmap €3,000 · from €2,000/month (50 h)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "AI Integration: RAG, Copilots, AI Agents, IDP",
+        "description": "AI on your own data: RAG knowledge assistants, copilots, AI agents connected to ERP/CRM, intelligent document processing.",
+        "url": "https://mk-tech.space/ai/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€40/hour"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Data Platforms: Microsoft Fabric, Databricks, DWH",
+        "description": "One version of the truth: DWH / Lakehouse on Microsoft Fabric or Databricks, pipelines, data quality.",
+        "url": "https://mk-tech.space/data/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€25/hour"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Business Intelligence & Power BI",
+        "description": "Management dashboards, semantic models and Power BI audits — reports people trust and use.",
+        "url": "https://mk-tech.space/bi/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€20/hour"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "MDM — Master Data Management Integration",
+        "description": "Vendor-neutral MDM: one golden record for customers, outlets, SKUs and addresses, integrated with 1C/BAS, ERP, CRM, EDI and Microsoft Fabric.",
+        "url": "https://mk-tech.space/mdm/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€35/hour (regular €44/hour)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "ERP & CRM Selection and Implementation",
+        "description": "Vendor-neutral selection, implementation and integration of ERP and CRM; migration from 1C.",
+        "url": "https://mk-tech.space/erp/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€30/hour"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Process Automation & RPA",
+        "description": "Software robots and AI agents for routine between systems, documents and portals.",
+        "url": "https://mk-tech.space/rpa/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€35/hour"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "IT Security (Cybersecurity) Audit for Business",
+        "description": "120+ checks in 4 areas, ISO 27001 & NIS2 gap analysis, phishing and backup tests, a 30/60/90-day fix plan.",
+        "url": "https://mk-tech.space/sec/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€1,999 (regular €2,499) · 2 weeks · money-back guarantee"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Business Mobile Apps for iOS & Android",
+        "description": "Apps for field sales, merchandising, warehouse, delivery and B2B ordering — published to App Store & Google Play and integrated with ERP/CRM.",
+        "url": "https://mk-tech.space/apps/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€1,299 (regular €3,249) · 2 weeks"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Custom Software: Web Apps, B2B Portals, APIs",
+        "description": "Web apps, B2B portals, APIs and integrations for processes no boxed product covers.",
+        "url": "https://mk-tech.space/dev/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€35/hour"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Corporate Training: Power BI, Fabric, SQL, AI",
+        "description": "Corporate programmes, workshops and 1:1 mentoring on your own data and cases.",
+        "url": "https://mk-tech.space/edu/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "description": "€40/hour · AI team training €1,500/group"
+        }
+      }
+    ]
+  }
+}
