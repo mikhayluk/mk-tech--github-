@@ -44,6 +44,33 @@
     "https://www.linkedin.com/in/mikhayluk/",
     "https://t.me/mktech_space"
   ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "SoftwareApplication",
+        "name": "RPilot",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, iOS",
+        "description": "RPilot builds the sales rep's day plan, prepares a pre-visit briefing, builds an AI order basket and turns voice into a CRM report. Integrates with 1C, BAS, SAP. 6-week pilot.",
+        "url": "https://mk-tech.space/products/rpilot/en/",
+        "featureList": [
+          "Sales rep day plan and route",
+          "Pre-visit briefing for each retail outlet",
+          "AI order basket: matrix, focus, promotions, dropped SKUs",
+          "Voice report to CRM and shelf photo report",
+          "Integration with 1C, BAS, SAP and CRM",
+          "Power BI dashboards for supervisors and the sales director"
+        ]
+      },
+      "url": "https://mk-tech.space/products/rpilot/en/",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "description": "Price after a 30-minute demo; 6-week pilot with a control group"
+      }
+    }
+  ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "MK-Tech services",

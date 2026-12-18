@@ -57,6 +57,11 @@ Every service starts with a free 30-minute online meeting: https://mk-tech.space
 - Use cases: sales reps (SFA), merchandising, warehouse, delivery, B2B customer ordering, production
 - Page: https://mk-tech.space/apps/
 
+### RPilot — AI service for sales representatives (MK-Tech product)
+- Price: after a 30-minute demo; depends on the number of sales reps, modules (day plan & route, pre-visit briefing, AI order basket, voice-to-CRM & photo report) and integrations (1C, BAS, SAP, CRM)
+- Pilot: 6 weeks, one region, control group; full rollout is paid only if the pilot shows an effect
+- Page: https://mk-tech.space/products/rpilot/en/ (13 languages, e.g. /products/rpilot/uk/, /products/rpilot/de/)
+
 ## Fixed hourly rates
 
 | Service | Rate | Page |

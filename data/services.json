@@ -346,5 +346,86 @@
         "ru": "ru/services/education-training.md"
       }
     }
+  ],
+  "products": [
+    {
+      "id": "rpilot",
+      "name": "RPilot",
+      "type": "SoftwareApplication",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "tagline": {
+        "en": "AI service for sales representatives",
+        "uk": "AI-сервіс для торгових представників",
+        "ru": "AI-сервис для торговых представителей"
+      },
+      "summary": {
+        "en": "A day plan, a briefing before every visit, a full order basket and a voice report straight into CRM. Reps spend more time selling, supervisors see the team without field trips.",
+        "uk": "План дня, брифінг перед кожним візитом, повний кошик замовлення і звіт голосом прямо в CRM. Торговий більше часу продає, супервайзер бачить команду без виїздів у поле.",
+        "ru": "План дня, брифинг перед каждым визитом, полная корзина заказа и отчёт голосом прямо в CRM. Торговый больше времени продаёт, супервайзер видит команду без выездов в поле."
+      },
+      "modules": {
+        "en": [
+          "Day plan and route",
+          "Pre-visit briefing",
+          "AI order basket",
+          "Voice → CRM and photo report"
+        ],
+        "uk": [
+          "План дня і маршрут",
+          "Брифінг перед візитом",
+          "AI-кошик замовлення",
+          "Голос → CRM і фотозвіт"
+        ],
+        "ru": [
+          "План дня и маршрут",
+          "Брифинг перед визитом",
+          "AI-корзина заказа",
+          "Голос → CRM и фотоотчёт"
+        ]
+      },
+      "price": {
+        "en": "After a 30-minute demo; 6-week pilot with a control group",
+        "uk": "Після демо 30 хв; пілот 6 тижнів з контрольною групою",
+        "ru": "После демо 30 мин; пилот 6 недель с контрольной группой"
+      },
+      "url": {
+        "en": "https://mk-tech.space/products/rpilot/en/",
+        "uk": "https://mk-tech.space/products/rpilot/uk/",
+        "ru": "https://mk-tech.space/products/rpilot/ru/",
+        "pl": "https://mk-tech.space/products/rpilot/pl/",
+        "de": "https://mk-tech.space/products/rpilot/de/",
+        "fr": "https://mk-tech.space/products/rpilot/fr/",
+        "es": "https://mk-tech.space/products/rpilot/es/",
+        "nl": "https://mk-tech.space/products/rpilot/nl/",
+        "pt": "https://mk-tech.space/products/rpilot/pt/",
+        "it": "https://mk-tech.space/products/rpilot/it/",
+        "tr": "https://mk-tech.space/products/rpilot/tr/",
+        "ro": "https://mk-tech.space/products/rpilot/ro/",
+        "he": "https://mk-tech.space/products/rpilot/he/"
+      },
+      "catalog": {
+        "en": "https://mk-tech.space/products/",
+        "uk": "https://mk-tech.space/products/uk/",
+        "ru": "https://mk-tech.space/products/ru/",
+        "pl": "https://mk-tech.space/products/pl/",
+        "de": "https://mk-tech.space/products/de/",
+        "fr": "https://mk-tech.space/products/fr/",
+        "es": "https://mk-tech.space/products/es/",
+        "nl": "https://mk-tech.space/products/nl/",
+        "pt": "https://mk-tech.space/products/pt/",
+        "it": "https://mk-tech.space/products/it/",
+        "tr": "https://mk-tech.space/products/tr/",
+        "ro": "https://mk-tech.space/products/ro/",
+        "he": "https://mk-tech.space/products/he/"
+      },
+      "details": {
+        "en": "products/rpilot.md",
+        "uk": "uk/products/rpilot.md",
+        "ru": "ru/products/rpilot.md"
+      }
+    }
   ]
 }
