@@ -1,8 +1,8 @@
 # MK-Tech products
 
-**Digital products for teams that sell in the field**
+**Digital products for teams that sell and deliver**
 
-We turn our ERP, data and AI experience in distribution into ready-made products. Each one connects to your systems and proves its effect in a pilot with a control group.
+We turn our ERP, data and AI experience in distribution into ready-made products: RPilot for sales reps and MDrivers for drivers. Each connects to your systems and proves its effect in a pilot.
 
 Products catalogue: <https://mk-tech.space/products/>
 
@@ -27,6 +27,27 @@ A day plan, a briefing before every visit, a full order basket and a voice repor
 
 → **[Full description](products/rpilot.md)** · [Product page](https://mk-tech.space/products/rpilot/en/) · [Book a 30-minute demo](https://mk-tech.space/book/?p=general)
 
+## MDrivers — waybill and delivery control on the driver's phone
+
+*New product · Android and iOS · For distributors and manufacturers with their own fleet*
+
+The driver runs the shift from the vehicle QR code to closing, the dispatcher sees every stop the moment it is checked in, and waybills reach accounting on their own.
+
+**What's inside:**
+
+- **Start by vehicle QR** — Route, manifest, documents and service before departure
+- **Stops by retail chain** — Receiving windows, “Arrived” and “Delivered”, idle time
+- **Short delivery with photo** — Reason, pieces, photo and a dispatcher alert
+- **Automatic waybill** — A waybill per vehicle after the shift — into accounting
+
+**What you'll see in the numbers:** On-time deliveries · Returns with proof · Idle time at stops · Time on waybills
+
+**Works with your systems:** 1C · BAS · ERP · GPS trackers · Power BI · Android · iOS
+
+4-week pilot on part of the fleet. Rollout to all vehicles only after the numbers.
+
+→ **[Full description](products/mdrivers.md)** · [Product page](https://mk-tech.space/products/mdrivers/en/) · [Book a 30-minute demo](https://mk-tech.space/book/?p=general)
+
 ## Why MK-Tech products
 
 - **Born in real distribution** — MK-Tech products are built on hands-on experience implementing ERP, data and AI in FMCG and distribution, not in a lab.
@@ -44,4 +65,6 @@ A day plan, a briefing before every visit, a full order basket and a voice repor
 
 ## The product page in 13 languages
 
-[English](https://mk-tech.space/products/rpilot/en/) · [Українська](https://mk-tech.space/products/rpilot/uk/) · [Русский](https://mk-tech.space/products/rpilot/ru/) · [Polski](https://mk-tech.space/products/rpilot/pl/) · [Deutsch](https://mk-tech.space/products/rpilot/de/) · [Français](https://mk-tech.space/products/rpilot/fr/) · [Español](https://mk-tech.space/products/rpilot/es/) · [Nederlands](https://mk-tech.space/products/rpilot/nl/) · [Português](https://mk-tech.space/products/rpilot/pt/) · [Italiano](https://mk-tech.space/products/rpilot/it/) · [Türkçe](https://mk-tech.space/products/rpilot/tr/) · [Română](https://mk-tech.space/products/rpilot/ro/) · [עברית](https://mk-tech.space/products/rpilot/he/)
+RPilot: [English](https://mk-tech.space/products/rpilot/en/) · [Українська](https://mk-tech.space/products/rpilot/uk/) · [Русский](https://mk-tech.space/products/rpilot/ru/) · [Polski](https://mk-tech.space/products/rpilot/pl/) · [Deutsch](https://mk-tech.space/products/rpilot/de/) · [Français](https://mk-tech.space/products/rpilot/fr/) · [Español](https://mk-tech.space/products/rpilot/es/) · [Nederlands](https://mk-tech.space/products/rpilot/nl/) · [Português](https://mk-tech.space/products/rpilot/pt/) · [Italiano](https://mk-tech.space/products/rpilot/it/) · [Türkçe](https://mk-tech.space/products/rpilot/tr/) · [Română](https://mk-tech.space/products/rpilot/ro/) · [עברית](https://mk-tech.space/products/rpilot/he/)
+
+MDrivers: [English](https://mk-tech.space/products/mdrivers/en/) · [Українська](https://mk-tech.space/products/mdrivers/uk/) · [Русский](https://mk-tech.space/products/mdrivers/ru/) · [Polski](https://mk-tech.space/products/mdrivers/pl/) · [Deutsch](https://mk-tech.space/products/mdrivers/de/) · [Français](https://mk-tech.space/products/mdrivers/fr/) · [Español](https://mk-tech.space/products/mdrivers/es/) · [Nederlands](https://mk-tech.space/products/mdrivers/nl/) · [Português](https://mk-tech.space/products/mdrivers/pt/) · [Italiano](https://mk-tech.space/products/mdrivers/it/) · [Türkçe](https://mk-tech.space/products/mdrivers/tr/) · [Română](https://mk-tech.space/products/mdrivers/ro/) · [עברית](https://mk-tech.space/products/mdrivers/he/)

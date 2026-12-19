@@ -3,7 +3,7 @@
   "website": "https://mk-tech.space/",
   "booking": "https://mk-tech.space/book/",
   "currency": "EUR",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "languages": [
     "en",
     "uk",
@@ -425,6 +425,85 @@
         "en": "products/rpilot.md",
         "uk": "uk/products/rpilot.md",
         "ru": "ru/products/rpilot.md"
+      }
+    },
+    {
+      "id": "mdrivers",
+      "name": "MDrivers",
+      "type": "SoftwareApplication",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "tagline": {
+        "en": "Digital waybill and delivery control",
+        "uk": "Подорожній лист і контроль доставок",
+        "ru": "Путевой лист и контроль доставок"
+      },
+      "summary": {
+        "en": "The driver runs the shift from the vehicle QR code to closing, the dispatcher sees every stop the moment it is checked in, and waybills reach accounting on their own.",
+        "uk": "Водій веде зміну від QR-коду авто до закриття, диспетчер бачить кожну точку в момент відмітки, а подорожні листи самі потрапляють в облік.",
+        "ru": "Водитель ведёт смену от QR-кода авто до закрытия, диспетчер видит каждую точку в момент отметки, а путевые листы сами попадают в учёт."
+      },
+      "modules": {
+        "en": [
+          "Start the shift with the vehicle QR",
+          "Route and stops by retail chain",
+          "Short delivery, return, refusal",
+          "Close the shift and the waybill"
+        ],
+        "uk": [
+          "Старт зміни через QR авто",
+          "Маршрут і точки за мережами",
+          "Недовіз, повернення, відмова",
+          "Закриття зміни і подорожній лист"
+        ],
+        "ru": [
+          "Старт смены по QR авто",
+          "Маршрут и точки по сетям",
+          "Недовоз, возврат, отказ",
+          "Закрытие смены и путевой лист"
+        ]
+      },
+      "price": {
+        "en": "After a 30-minute demo; 4-week pilot on part of the fleet",
+        "uk": "Після демо 30 хв; пілот 4 тижні на частині парку",
+        "ru": "После демо 30 мин; пилот 4 недели на части парка"
+      },
+      "url": {
+        "en": "https://mk-tech.space/products/mdrivers/en/",
+        "uk": "https://mk-tech.space/products/mdrivers/uk/",
+        "ru": "https://mk-tech.space/products/mdrivers/ru/",
+        "pl": "https://mk-tech.space/products/mdrivers/pl/",
+        "de": "https://mk-tech.space/products/mdrivers/de/",
+        "fr": "https://mk-tech.space/products/mdrivers/fr/",
+        "es": "https://mk-tech.space/products/mdrivers/es/",
+        "nl": "https://mk-tech.space/products/mdrivers/nl/",
+        "pt": "https://mk-tech.space/products/mdrivers/pt/",
+        "it": "https://mk-tech.space/products/mdrivers/it/",
+        "tr": "https://mk-tech.space/products/mdrivers/tr/",
+        "ro": "https://mk-tech.space/products/mdrivers/ro/",
+        "he": "https://mk-tech.space/products/mdrivers/he/"
+      },
+      "catalog": {
+        "en": "https://mk-tech.space/products/",
+        "uk": "https://mk-tech.space/products/uk/",
+        "ru": "https://mk-tech.space/products/ru/",
+        "pl": "https://mk-tech.space/products/pl/",
+        "de": "https://mk-tech.space/products/de/",
+        "fr": "https://mk-tech.space/products/fr/",
+        "es": "https://mk-tech.space/products/es/",
+        "nl": "https://mk-tech.space/products/nl/",
+        "pt": "https://mk-tech.space/products/pt/",
+        "it": "https://mk-tech.space/products/it/",
+        "tr": "https://mk-tech.space/products/tr/",
+        "ro": "https://mk-tech.space/products/ro/",
+        "he": "https://mk-tech.space/products/he/"
+      },
+      "details": {
+        "en": "products/mdrivers.md",
+        "uk": "uk/products/mdrivers.md",
+        "ru": "ru/products/mdrivers.md"
       }
     }
   ]

@@ -69,6 +69,34 @@
         "priceCurrency": "EUR",
         "description": "Price after a 30-minute demo; 6-week pilot with a control group"
       }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "SoftwareApplication",
+        "name": "MDrivers",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, iOS",
+        "description": "MDrivers: start the shift by vehicle QR, route by retail chain and receiving window, short deliveries with a report photo, a waybill per vehicle sent to accounting automatically. Works offline. Android and iOS.",
+        "url": "https://mk-tech.space/products/mdrivers/en/",
+        "featureList": [
+          "Digital waybill for each vehicle, sent to accounting automatically",
+          "Shift start by vehicle QR code with document and service checks",
+          "Driver route with stops by retail chain, weight, pieces and receiving windows",
+          "“Arrived” and “Delivered” check-ins with idle time per stop",
+          "Short deliveries, returns and refusals with a mandatory report photo",
+          "Real-time dispatcher alerts",
+          "Offline mode with synchronisation",
+          "Integration with 1C, BAS, ERP and GPS trackers",
+          "Power BI dashboards for logistics and finance"
+        ]
+      },
+      "url": "https://mk-tech.space/products/mdrivers/en/",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "description": "Price after a 30-minute demo; 4-week pilot on part of the fleet"
+      }
     }
   ],
   "hasOfferCatalog": {

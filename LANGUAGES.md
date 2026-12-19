@@ -20,4 +20,4 @@ The website https://mk-tech.space/ is fully translated; every service page exist
 
 Service paths are the same in every language: `/dt/`, `/ai/`, `/data/`, `/bi/`, `/erp/`, `/apps/`, `/dev/`, `/rpa/`, `/sec/`, `/mdm/`, `/edu/`, `/book/` — e.g. https://mk-tech.space/de/mdm/.
 
-Products are also available in all 13 languages: catalogue https://mk-tech.space/products/ (English) and `/products/<lang>/`; RPilot at `/products/rpilot/<lang>/` — e.g. https://mk-tech.space/products/rpilot/de/.
+Products are also available in all 13 languages: catalogue https://mk-tech.space/products/ (English) and `/products/<lang>/`; RPilot at `/products/rpilot/<lang>/` — e.g. https://mk-tech.space/products/rpilot/de/; MDrivers at `/products/mdrivers/<lang>/` — e.g. https://mk-tech.space/products/mdrivers/de/.

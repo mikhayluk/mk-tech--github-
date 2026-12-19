@@ -1,6 +1,6 @@
 # Pricing — MK-Tech
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 Currency: EUR. Prices are the same on every language version of https://mk-tech.space/. No hidden markups or extra charges.
 Every service starts with a free 30-minute online meeting: https://mk-tech.space/book/
 
@@ -61,6 +61,11 @@ Every service starts with a free 30-minute online meeting: https://mk-tech.space
 - Price: after a 30-minute demo; depends on the number of sales reps, modules (day plan & route, pre-visit briefing, AI order basket, voice-to-CRM & photo report) and integrations (1C, BAS, SAP, CRM)
 - Pilot: 6 weeks, one region, control group; full rollout is paid only if the pilot shows an effect
 - Page: https://mk-tech.space/products/rpilot/en/ (13 languages, e.g. /products/rpilot/uk/, /products/rpilot/de/)
+
+### MDrivers — digital waybill and delivery control app for drivers (MK-Tech product)
+- Price: after a 30-minute demo; depends on the number of vehicles, modules (digital waybills, delivery control with report photos, dispatcher dashboard, Power BI reports) and integrations (1C, BAS, ERP, TMS, GPS trackers)
+- Pilot: 4 weeks on part of the fleet compared with the rest; rollout to all vehicles is paid only if the pilot shows an effect
+- Page: https://mk-tech.space/products/mdrivers/en/ (13 languages, e.g. /products/mdrivers/uk/, /products/mdrivers/de/)
 
 ## Fixed hourly rates
 

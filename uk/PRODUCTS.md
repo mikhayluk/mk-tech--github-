@@ -1,8 +1,8 @@
 # Продукти MK-Tech
 
-**Цифрові продукти для команд, які продають у полі**
+**Цифрові продукти для команд, які продають і доставляють**
 
-Ми перетворюємо досвід ERP, даних і AI у дистрибуції на готові продукти. Кожен підключається до ваших систем і доводить ефект на пілоті з контрольною групою.
+Ми перетворюємо досвід ERP, даних і AI у дистрибуції на готові продукти: RPilot для торгових представників і MDrivers для водіїв. Кожен підключається до ваших систем і доводить ефект на пілоті.
 
 Каталог продуктів: <https://mk-tech.space/products/uk/>
 
@@ -27,6 +27,27 @@
 
 → **[Повний опис](products/rpilot.md)** · [Сторінка продукту](https://mk-tech.space/products/rpilot/uk/) · [Записатися на демо 30 хв](https://mk-tech.space/uk/book/?p=general)
 
+## MDrivers — подорожній лист і контроль доставок у телефоні водія
+
+*Новий продукт · Android та iOS · Для дистриб’юторів і виробників з власним автопарком*
+
+Водій веде зміну від QR-коду авто до закриття, диспетчер бачить кожну точку в момент відмітки, а подорожні листи самі потрапляють в облік.
+
+**Що всередині:**
+
+- **Старт за QR авто** — Маршрут, реєстр, документи й ТО до виїзду
+- **Точки за мережами** — Вікна приймання, «Приїхав» і «Доставлено», простій
+- **Недовіз з фото акту** — Причина, місця, фото і сповіщення диспетчеру
+- **Подорожній лист сам** — Лист на кожне авто після закриття зміни — в облік
+
+**Що ви побачите в цифрах:** Доставки у вікні · Повернення з доказом · Простій на точках · Час на подорожні листи
+
+**Працює з вашими системами:** 1С · BAS · ERP · GPS-трекери · Power BI · Android · iOS
+
+Пілот 4 тижні на частині парку. Розгортання на всі машини — тільки після цифр.
+
+→ **[Повний опис](products/mdrivers.md)** · [Сторінка продукту](https://mk-tech.space/products/mdrivers/uk/) · [Записатися на демо 30 хв](https://mk-tech.space/uk/book/?p=general)
+
 ## Чому продукти MK-Tech
 
 - **Виросли з реальної дистрибуції** — Продукти MK-Tech побудовані на досвіді впровадження ERP, даних і AI у FMCG та дистрибуції, а не в лабораторії.
@@ -44,4 +65,6 @@
 
 ## Сторінка продукту 13 мовами
 
-[English](https://mk-tech.space/products/rpilot/en/) · [Українська](https://mk-tech.space/products/rpilot/uk/) · [Русский](https://mk-tech.space/products/rpilot/ru/) · [Polski](https://mk-tech.space/products/rpilot/pl/) · [Deutsch](https://mk-tech.space/products/rpilot/de/) · [Français](https://mk-tech.space/products/rpilot/fr/) · [Español](https://mk-tech.space/products/rpilot/es/) · [Nederlands](https://mk-tech.space/products/rpilot/nl/) · [Português](https://mk-tech.space/products/rpilot/pt/) · [Italiano](https://mk-tech.space/products/rpilot/it/) · [Türkçe](https://mk-tech.space/products/rpilot/tr/) · [Română](https://mk-tech.space/products/rpilot/ro/) · [עברית](https://mk-tech.space/products/rpilot/he/)
+RPilot: [English](https://mk-tech.space/products/rpilot/en/) · [Українська](https://mk-tech.space/products/rpilot/uk/) · [Русский](https://mk-tech.space/products/rpilot/ru/) · [Polski](https://mk-tech.space/products/rpilot/pl/) · [Deutsch](https://mk-tech.space/products/rpilot/de/) · [Français](https://mk-tech.space/products/rpilot/fr/) · [Español](https://mk-tech.space/products/rpilot/es/) · [Nederlands](https://mk-tech.space/products/rpilot/nl/) · [Português](https://mk-tech.space/products/rpilot/pt/) · [Italiano](https://mk-tech.space/products/rpilot/it/) · [Türkçe](https://mk-tech.space/products/rpilot/tr/) · [Română](https://mk-tech.space/products/rpilot/ro/) · [עברית](https://mk-tech.space/products/rpilot/he/)
+
+MDrivers: [English](https://mk-tech.space/products/mdrivers/en/) · [Українська](https://mk-tech.space/products/mdrivers/uk/) · [Русский](https://mk-tech.space/products/mdrivers/ru/) · [Polski](https://mk-tech.space/products/mdrivers/pl/) · [Deutsch](https://mk-tech.space/products/mdrivers/de/) · [Français](https://mk-tech.space/products/mdrivers/fr/) · [Español](https://mk-tech.space/products/mdrivers/es/) · [Nederlands](https://mk-tech.space/products/mdrivers/nl/) · [Português](https://mk-tech.space/products/mdrivers/pt/) · [Italiano](https://mk-tech.space/products/mdrivers/it/) · [Türkçe](https://mk-tech.space/products/mdrivers/tr/) · [Română](https://mk-tech.space/products/mdrivers/ro/) · [עברית](https://mk-tech.space/products/mdrivers/he/)
