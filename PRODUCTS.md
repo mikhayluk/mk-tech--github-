@@ -2,7 +2,7 @@
 
 **Digital products for teams that sell and deliver**
 
-We turn our ERP, data and AI experience in distribution into ready-made products: RPilot for sales reps and MDrivers for drivers. Each connects to your systems and proves its effect in a pilot.
+We turn our ERP, data and AI experience in distribution into ready-made products: RPilot for sales reps, MDrivers for drivers and MSales for customer self-ordering. Each connects to your systems and proves its effect in a pilot.
 
 Products catalogue: <https://mk-tech.space/products/>
 
@@ -48,6 +48,27 @@ The driver runs the shift from the vehicle QR code to closing, the dispatcher se
 
 → **[Full description](products/mdrivers.md)** · [Product page](https://mk-tech.space/products/mdrivers/en/) · [Book a 30-minute demo](https://mk-tech.space/book/?p=general)
 
+## MSales — B2B self-ordering app for your customers
+
+*New product · Android and iOS · For manufacturers and distributors selling to shops and cafés*
+
+Your customers order on their own, 24/7, at their prices, with payment terms and bonus points. Orders go straight into your ERP while reps work on growth.
+
+**What's inside:**
+
+- **Outlet home** — Delivery, credit, repeat order, “Time to reorder”
+- **Catalogue with customer prices** — Discount off list, pack sizes, promotions
+- **Cart and minimum order** — Progress to minimum, discount, bonuses
+- **Checkout and payment** — Date and slot, terms within the limit, bonuses
+
+**What you'll see in the numbers:** Self-order share · Average order · Orders 24/7 · Manager time
+
+**Works with your systems:** 1C · BAS · SAP · CRM · Power BI · Android · iOS
+
+Launch in 8 weeks with a group of customers. Rollout to the whole base only after the numbers.
+
+→ **[Full description](products/msales.md)** · [Product page](https://mk-tech.space/products/msales/en/) · [Book a 30-minute demo](https://mk-tech.space/book/?p=general)
+
 ## Why MK-Tech products
 
 - **Born in real distribution** — MK-Tech products are built on hands-on experience implementing ERP, data and AI in FMCG and distribution, not in a lab.
@@ -68,3 +89,5 @@ The driver runs the shift from the vehicle QR code to closing, the dispatcher se
 RPilot: [English](https://mk-tech.space/products/rpilot/en/) · [Українська](https://mk-tech.space/products/rpilot/uk/) · [Русский](https://mk-tech.space/products/rpilot/ru/) · [Polski](https://mk-tech.space/products/rpilot/pl/) · [Deutsch](https://mk-tech.space/products/rpilot/de/) · [Français](https://mk-tech.space/products/rpilot/fr/) · [Español](https://mk-tech.space/products/rpilot/es/) · [Nederlands](https://mk-tech.space/products/rpilot/nl/) · [Português](https://mk-tech.space/products/rpilot/pt/) · [Italiano](https://mk-tech.space/products/rpilot/it/) · [Türkçe](https://mk-tech.space/products/rpilot/tr/) · [Română](https://mk-tech.space/products/rpilot/ro/) · [עברית](https://mk-tech.space/products/rpilot/he/)
 
 MDrivers: [English](https://mk-tech.space/products/mdrivers/en/) · [Українська](https://mk-tech.space/products/mdrivers/uk/) · [Русский](https://mk-tech.space/products/mdrivers/ru/) · [Polski](https://mk-tech.space/products/mdrivers/pl/) · [Deutsch](https://mk-tech.space/products/mdrivers/de/) · [Français](https://mk-tech.space/products/mdrivers/fr/) · [Español](https://mk-tech.space/products/mdrivers/es/) · [Nederlands](https://mk-tech.space/products/mdrivers/nl/) · [Português](https://mk-tech.space/products/mdrivers/pt/) · [Italiano](https://mk-tech.space/products/mdrivers/it/) · [Türkçe](https://mk-tech.space/products/mdrivers/tr/) · [Română](https://mk-tech.space/products/mdrivers/ro/) · [עברית](https://mk-tech.space/products/mdrivers/he/)
+
+MSales: [English](https://mk-tech.space/products/msales/en/) · [Українська](https://mk-tech.space/products/msales/uk/) · [Русский](https://mk-tech.space/products/msales/ru/) · [Polski](https://mk-tech.space/products/msales/pl/) · [Deutsch](https://mk-tech.space/products/msales/de/) · [Français](https://mk-tech.space/products/msales/fr/) · [Español](https://mk-tech.space/products/msales/es/) · [Nederlands](https://mk-tech.space/products/msales/nl/) · [Português](https://mk-tech.space/products/msales/pt/) · [Italiano](https://mk-tech.space/products/msales/it/) · [Türkçe](https://mk-tech.space/products/msales/tr/) · [Română](https://mk-tech.space/products/msales/ro/) · [עברית](https://mk-tech.space/products/msales/he/)

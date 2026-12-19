@@ -2,7 +2,7 @@
 
 **Цифровые продукты для команд, которые продают и доставляют**
 
-Мы превращаем опыт ERP, данных и AI в дистрибуции в готовые продукты: RPilot для торговых представителей и MDrivers для водителей. Каждый подключается к вашим системам и доказывает эффект на пилоте.
+Мы превращаем опыт ERP, данных и AI в дистрибуции в готовые продукты: RPilot для торговых представителей, MDrivers для водителей и MSales для самозаказа клиентов. Каждый подключается к вашим системам и доказывает эффект на пилоте.
 
 Каталог продуктов: <https://mk-tech.space/products/ru/>
 
@@ -48,6 +48,27 @@
 
 → **[Полное описание](products/mdrivers.md)** · [Страница продукта](https://mk-tech.space/products/mdrivers/ru/) · [Записаться на демо 30 мин](https://mk-tech.space/ru/book/?p=general)
 
+## MSales — B2B-приложение самозаказа для ваших клиентов
+
+*Новый продукт · Android и iOS · Для производителей и дистрибьюторов, которые продают магазинам и кафе*
+
+Ваши клиенты заказывают сами, 24/7, по своим ценам, с лимитом отсрочки и бонусами. Заказы сразу попадают в вашу ERP, а торговые занимаются развитием.
+
+**Что внутри:**
+
+- **Главная точки** — Доставка, лимит, повтор заказа, «Пора дозаказать»
+- **Каталог с ценами клиента** — Скидка от прайса, кратность, акции
+- **Корзина и минималка** — Прогресс до минимума, скидка, бонусы
+- **Оформление и оплата** — Дата и слот, отсрочка в рамках лимита, бонусы
+
+**Что вы увидите в цифрах:** Доля самозаказов · Средний чек · Заказы 24/7 · Время менеджеров
+
+**Работает с вашими системами:** 1С · BAS · SAP · CRM · Power BI · Android · iOS
+
+Запуск за 8 недель на группе клиентов. Развёртывание на всю базу — только после цифр.
+
+→ **[Полное описание](products/msales.md)** · [Страница продукта](https://mk-tech.space/products/msales/ru/) · [Записаться на демо 30 мин](https://mk-tech.space/ru/book/?p=general)
+
 ## Почему продукты MK-Tech
 
 - **Выросли из реальной дистрибуции** — Продукты MK-Tech построены на опыте внедрения ERP, данных и AI в FMCG и дистрибуции, а не в лаборатории.
@@ -68,3 +89,5 @@
 RPilot: [English](https://mk-tech.space/products/rpilot/en/) · [Українська](https://mk-tech.space/products/rpilot/uk/) · [Русский](https://mk-tech.space/products/rpilot/ru/) · [Polski](https://mk-tech.space/products/rpilot/pl/) · [Deutsch](https://mk-tech.space/products/rpilot/de/) · [Français](https://mk-tech.space/products/rpilot/fr/) · [Español](https://mk-tech.space/products/rpilot/es/) · [Nederlands](https://mk-tech.space/products/rpilot/nl/) · [Português](https://mk-tech.space/products/rpilot/pt/) · [Italiano](https://mk-tech.space/products/rpilot/it/) · [Türkçe](https://mk-tech.space/products/rpilot/tr/) · [Română](https://mk-tech.space/products/rpilot/ro/) · [עברית](https://mk-tech.space/products/rpilot/he/)
 
 MDrivers: [English](https://mk-tech.space/products/mdrivers/en/) · [Українська](https://mk-tech.space/products/mdrivers/uk/) · [Русский](https://mk-tech.space/products/mdrivers/ru/) · [Polski](https://mk-tech.space/products/mdrivers/pl/) · [Deutsch](https://mk-tech.space/products/mdrivers/de/) · [Français](https://mk-tech.space/products/mdrivers/fr/) · [Español](https://mk-tech.space/products/mdrivers/es/) · [Nederlands](https://mk-tech.space/products/mdrivers/nl/) · [Português](https://mk-tech.space/products/mdrivers/pt/) · [Italiano](https://mk-tech.space/products/mdrivers/it/) · [Türkçe](https://mk-tech.space/products/mdrivers/tr/) · [Română](https://mk-tech.space/products/mdrivers/ro/) · [עברית](https://mk-tech.space/products/mdrivers/he/)
+
+MSales: [English](https://mk-tech.space/products/msales/en/) · [Українська](https://mk-tech.space/products/msales/uk/) · [Русский](https://mk-tech.space/products/msales/ru/) · [Polski](https://mk-tech.space/products/msales/pl/) · [Deutsch](https://mk-tech.space/products/msales/de/) · [Français](https://mk-tech.space/products/msales/fr/) · [Español](https://mk-tech.space/products/msales/es/) · [Nederlands](https://mk-tech.space/products/msales/nl/) · [Português](https://mk-tech.space/products/msales/pt/) · [Italiano](https://mk-tech.space/products/msales/it/) · [Türkçe](https://mk-tech.space/products/msales/tr/) · [Română](https://mk-tech.space/products/msales/ro/) · [עברית](https://mk-tech.space/products/msales/he/)

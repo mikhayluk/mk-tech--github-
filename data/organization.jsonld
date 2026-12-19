@@ -97,6 +97,40 @@
         "priceCurrency": "EUR",
         "description": "Price after a 30-minute demo; 4-week pilot on part of the fleet"
       }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "SoftwareApplication",
+        "name": "MSales",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, iOS, Web",
+        "description": "MSales: an MK-Tech mobile app with your logo and corporate colours where shops and cafés order on their own 24/7 at customer-specific prices, with a credit limit, bonuses and a delivery date. Integrates with 1C, BAS and ERP. Android and iOS.",
+        "url": "https://mk-tech.space/products/msales/en/",
+        "featureList": [
+          "MK-Tech B2B self-ordering app with the supplier’s logo and corporate colours",
+          "Customer-specific prices, list price and discount",
+          "Order pack sizes: kilograms, pieces, boxes",
+          "Minimum order with progress in the cart",
+          "Credit limit and payment terms within the contract",
+          "Bonus account: earning and redeeming points",
+          "Repeat order and “Time to reorder” recommendations",
+          "Delivery date and slot from the outlet's schedule",
+          "New partner application in the app",
+          "Integration with 1C, BAS, ERP and CRM",
+          "Power BI dashboards for commercial management"
+        ],
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Manufacturers and distributors selling to shops, cafés and retail outlets"
+        }
+      },
+      "url": "https://mk-tech.space/products/msales/en/",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "description": "Price after a 30-minute demo; launch in about 8 weeks"
+      }
     }
   ],
   "hasOfferCatalog": {

@@ -60,12 +60,20 @@ Every service starts with a free 30-minute online meeting: https://mk-tech.space
 ### RPilot — AI service for sales representatives (MK-Tech product)
 - Price: after a 30-minute demo; depends on the number of sales reps, modules (day plan & route, pre-visit briefing, AI order basket, voice-to-CRM & photo report) and integrations (1C, BAS, SAP, CRM)
 - Pilot: 6 weeks, one region, control group; full rollout is paid only if the pilot shows an effect
+- Styling: an MK-Tech app styled with your company logo and corporate colours
 - Page: https://mk-tech.space/products/rpilot/en/ (13 languages, e.g. /products/rpilot/uk/, /products/rpilot/de/)
 
 ### MDrivers — digital waybill and delivery control app for drivers (MK-Tech product)
 - Price: after a 30-minute demo; depends on the number of vehicles, modules (digital waybills, delivery control with report photos, dispatcher dashboard, Power BI reports) and integrations (1C, BAS, ERP, TMS, GPS trackers)
 - Pilot: 4 weeks on part of the fleet compared with the rest; rollout to all vehicles is paid only if the pilot shows an effect
+- Styling: an MK-Tech app styled with your company logo and corporate colours
 - Page: https://mk-tech.space/products/mdrivers/en/ (13 languages, e.g. /products/mdrivers/uk/, /products/mdrivers/de/)
+
+### MSales — B2B self-ordering app for retail outlets (MK-Tech product)
+- Price: after a 30-minute demo; depends on the number of customers (outlets), modules (catalogue and cart, credit limits and payment terms, bonus points, partner application, manager dashboard, Power BI) and integrations (1C, BAS, SAP, ERP, CRM)
+- Launch: about 8 weeks with a group of customers (integration, styling with your logo and corporate colours, first outlets); rollout to the whole base is paid only if the launch shows an effect
+- Styling: an MK-Tech app styled with your company logo and corporate colours
+- Page: https://mk-tech.space/products/msales/en/ (13 languages, e.g. /products/msales/uk/, /products/msales/de/)
 
 ## Fixed hourly rates
 

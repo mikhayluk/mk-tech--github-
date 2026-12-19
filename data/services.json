@@ -356,6 +356,11 @@
         "Android",
         "iOS"
       ],
+      "customization": {
+        "en": "MK-Tech app styled with the client company logo and corporate colours",
+        "uk": "Застосунок MK-Tech з логотипом і корпоративними кольорами компанії",
+        "ru": "Приложение MK-Tech с логотипом и корпоративными цветами компании"
+      },
       "tagline": {
         "en": "AI service for sales representatives",
         "uk": "AI-сервіс для торгових представників",
@@ -435,6 +440,11 @@
         "Android",
         "iOS"
       ],
+      "customization": {
+        "en": "MK-Tech app styled with the client company logo and corporate colours",
+        "uk": "Застосунок MK-Tech з логотипом і корпоративними кольорами компанії",
+        "ru": "Приложение MK-Tech с логотипом и корпоративными цветами компании"
+      },
       "tagline": {
         "en": "Digital waybill and delivery control",
         "uk": "Подорожній лист і контроль доставок",
@@ -504,6 +514,117 @@
         "en": "products/mdrivers.md",
         "uk": "uk/products/mdrivers.md",
         "ru": "ru/products/mdrivers.md"
+      }
+    },
+    {
+      "id": "msales",
+      "name": "MSales",
+      "type": "SoftwareApplication",
+      "platforms": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "customization": {
+        "en": "MK-Tech app styled with the client company logo and corporate colours",
+        "uk": "Застосунок MK-Tech з логотипом і корпоративними кольорами компанії",
+        "ru": "Приложение MK-Tech с логотипом и корпоративными цветами компании"
+      },
+      "tagline": {
+        "en": "B2B self-ordering app for your customers",
+        "uk": "B2B-застосунок самозамовлення для ваших клієнтів",
+        "ru": "B2B-приложение самозаказа для ваших клиентов"
+      },
+      "summary": {
+        "en": "Your customers order on their own, 24/7, at their prices, with payment terms and bonus points. Orders go straight into your ERP while reps work on growth.",
+        "uk": "Ваші клієнти замовляють самі, 24/7, за своїми цінами, з лімітом відстрочки й бонусами. Замовлення одразу потрапляють у вашу ERP, а торгові займаються розвитком.",
+        "ru": "Ваши клиенты заказывают сами, 24/7, по своим ценам, с лимитом отсрочки и бонусами. Заказы сразу попадают в вашу ERP, а торговые занимаются развитием."
+      },
+      "modules": {
+        "en": [
+          "Outlet home",
+          "Catalogue with customer prices",
+          "Cart with a minimum order check",
+          "Checkout and payment"
+        ],
+        "uk": [
+          "Головна точки",
+          "Каталог з індивідуальними цінами",
+          "Кошик з контролем мінімалки",
+          "Оформлення і оплата"
+        ],
+        "ru": [
+          "Главная точки",
+          "Каталог с индивидуальными ценами",
+          "Корзина с контролем минималки",
+          "Оформление и оплата"
+        ]
+      },
+      "benefits": {
+        "en": [
+          "Sales with no days off",
+          "Bigger average order",
+          "Small outlets pay off",
+          "Receivables under control",
+          "Reps focus on growth",
+          "Demand data every day"
+        ],
+        "uk": [
+          "Продажі без вихідних",
+          "Більший середній чек",
+          "Дрібні точки вигідні",
+          "Дебіторка під контролем",
+          "Торговий займається розвитком",
+          "Дані про попит щодня"
+        ],
+        "ru": [
+          "Продажи без выходных",
+          "Больший средний чек",
+          "Мелкие точки выгодны",
+          "Дебиторка под контролем",
+          "Торговый занимается развитием",
+          "Данные о спросе каждый день"
+        ]
+      },
+      "price": {
+        "en": "Price after a 30-minute demo; launch in about 8 weeks on a group of clients",
+        "uk": "Ціна після демо 30 хв; запуск за 8 тижнів на групі клієнтів",
+        "ru": "Цена после демо 30 мин; запуск за 8 недель на группе клиентов"
+      },
+      "url": {
+        "en": "https://mk-tech.space/products/msales/en/",
+        "uk": "https://mk-tech.space/products/msales/uk/",
+        "ru": "https://mk-tech.space/products/msales/ru/",
+        "pl": "https://mk-tech.space/products/msales/pl/",
+        "de": "https://mk-tech.space/products/msales/de/",
+        "fr": "https://mk-tech.space/products/msales/fr/",
+        "es": "https://mk-tech.space/products/msales/es/",
+        "nl": "https://mk-tech.space/products/msales/nl/",
+        "pt": "https://mk-tech.space/products/msales/pt/",
+        "it": "https://mk-tech.space/products/msales/it/",
+        "tr": "https://mk-tech.space/products/msales/tr/",
+        "ro": "https://mk-tech.space/products/msales/ro/",
+        "he": "https://mk-tech.space/products/msales/he/"
+      },
+      "catalog": {
+        "en": "https://mk-tech.space/products/",
+        "uk": "https://mk-tech.space/products/uk/",
+        "ru": "https://mk-tech.space/products/ru/",
+        "pl": "https://mk-tech.space/products/pl/",
+        "de": "https://mk-tech.space/products/de/",
+        "fr": "https://mk-tech.space/products/fr/",
+        "es": "https://mk-tech.space/products/es/",
+        "nl": "https://mk-tech.space/products/nl/",
+        "pt": "https://mk-tech.space/products/pt/",
+        "it": "https://mk-tech.space/products/it/",
+        "tr": "https://mk-tech.space/products/tr/",
+        "ro": "https://mk-tech.space/products/ro/",
+        "he": "https://mk-tech.space/products/he/"
+      },
+      "details": {
+        "en": "products/msales.md",
+        "uk": "uk/products/msales.md",
+        "ru": "ru/products/msales.md"
       }
     }
   ]

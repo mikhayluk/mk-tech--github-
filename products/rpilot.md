@@ -128,6 +128,10 @@ Yes. MK-Tech does the integration: we take data for RPilot from your systems and
 
 Android and iOS. Reps use RPilot on the same phone they use today.
 
+**Can RPilot be styled for our company?**
+
+Yes. RPilot is an MK-Tech app for Android and iOS. We add your logo and style the interface in your company’s corporate colours.
+
 **How soon will we see results?**
 
 The pilot takes about 6 weeks: one week for data and integration, then the team works and we compare with the control group.
