@@ -1,8 +1,18 @@
 # MK-Tech products
 
-**Digital products for teams that sell and deliver**
+**Sell more at every outlet and know it’s already on the shelf**
 
-We turn our ERP, data and AI experience in distribution into ready-made products: RPilot for sales reps, MDrivers for drivers and MSales for customer self-ordering. Each connects to your systems and proves its effect in a pilot.
+RPilot helps the sales rep build a bigger order, MSales lets customers reorder on their own 24/7, MDrivers delivers and confirms every drop with a photo. All three work with your ERP.
+
+- Pilot from 4 weeks
+- We do the ERP integration
+- Rollout only after the numbers
+
+**One customer, one day** (Ranok Market):
+
+- **09:12 · RPilot · Sales rep** — AI basket: +5 lines on the usual order (forgotten SKUs and promos, the rep confirmed)
+- **23:40 · MSales · Customer** — Reorder #1043 without a phone call (the shop has closed, the manager is home)
+- **08:47 · MDrivers · Driver** — Delivered inside the receiving window (the invoice photo is already with the dispatcher)
 
 Products catalogue: <https://mk-tech.space/products/>
 
