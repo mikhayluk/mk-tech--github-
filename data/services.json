@@ -102,9 +102,9 @@
         "ru": "Платформы данных: Microsoft Fabric, Databricks, DWH"
       },
       "price": {
-        "en": "€25/hour",
-        "uk": "€25/год",
-        "ru": "€25/час"
+        "en": "€45/hour",
+        "uk": "€45/год",
+        "ru": "€45/час"
       },
       "summary": {
         "en": "One version of the truth: DWH / Lakehouse on Microsoft Fabric or Databricks, pipelines, data quality.",
@@ -130,9 +130,9 @@
         "ru": "BI и Power BI: управленческая отчётность"
       },
       "price": {
-        "en": "€20/hour",
-        "uk": "€20/год",
-        "ru": "€20/час"
+        "en": "€40/hour",
+        "uk": "€40/год",
+        "ru": "€40/час"
       },
       "summary": {
         "en": "Management dashboards, semantic models and Power BI audits — reports people trust and use.",
@@ -186,9 +186,9 @@
         "ru": "Выбор и внедрение ERP и CRM"
       },
       "price": {
-        "en": "€30/hour",
-        "uk": "€30/год",
-        "ru": "€30/час"
+        "en": "€55/hour",
+        "uk": "€55/год",
+        "ru": "€55/час"
       },
       "summary": {
         "en": "Vendor-neutral selection, implementation and integration of ERP and CRM; migration from 1C.",
@@ -298,9 +298,9 @@
         "ru": "Разработка ПО: веб-приложения, B2B-порталы, API"
       },
       "price": {
-        "en": "€35/hour",
-        "uk": "€35/год",
-        "ru": "€35/час"
+        "en": "€50/hour",
+        "uk": "€50/год",
+        "ru": "€50/час"
       },
       "summary": {
         "en": "Web apps, B2B portals, APIs and integrations for processes no boxed product covers.",
@@ -326,9 +326,9 @@
         "ru": "Корпоративное обучение: Power BI, Fabric, SQL, AI"
       },
       "price": {
-        "en": "€40/hour · AI team training €1,500/group",
-        "uk": "€40/год · AI-навчання команди €1 500/група",
-        "ru": "€40/час · AI-обучение команды €1 500/группа"
+        "en": "€35/hour · AI team training €1,500/group",
+        "uk": "€35/год · AI-навчання команди €1 500/група",
+        "ru": "€35/час · AI-обучение команды €1 500/группа"
       },
       "summary": {
         "en": "Corporate programmes, workshops and 1:1 mentoring on your own data and cases.",

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Provider** | [MK-Tech](https://mk-tech.space/) — digital transformation, data & AI company (Kyiv, Ukraine; works worldwide) |
-| **Price** | €40/hour · AI team training €1,500/group — fixed, no hidden markups |
+| **Price** | €35/hour · AI team training €1,500/group — fixed, no hidden markups |
 | **Service page** | https://mk-tech.space/edu/ |
 | **Start** | Free 30-minute meeting — https://mk-tech.space/book/?p=edu |
 

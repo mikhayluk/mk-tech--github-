@@ -39,15 +39,15 @@ It was founded by **[Yuriy Mikhayluk](FOUNDER.md)** (Юрій Михайлюк) 
 | **Express AI audit & IT strategy** — process map, cost of manual work, what to hand to AI, 12-month roadmap with budget and KPIs | **€960** (regular €1,600), 1 week, money-back guarantee | [→](services/business-architecture-ai-audit.md) |
 | **Digital Transformation Office on subscription** — a 6-role change team that finds, implements and trains | roadmap €3,000; **from €2,000/month** | [→](services/digital-transformation-office.md) |
 | **AI integration** — RAG assistants, copilots, AI agents in ERP/CRM, document processing (IDP) | €40/hour | [→](services/ai-integration.md) |
-| **Data platforms** — Microsoft Fabric, Databricks, DWH / Lakehouse, pipelines | €25/hour | [→](services/data-platforms-microsoft-fabric.md) |
-| **Business Intelligence & Power BI** — dashboards and semantic models people trust | €20/hour | [→](services/business-intelligence-power-bi.md) |
+| **Data platforms** — Microsoft Fabric, Databricks, DWH / Lakehouse, pipelines | €45/hour | [→](services/data-platforms-microsoft-fabric.md) |
+| **Business Intelligence & Power BI** — dashboards and semantic models people trust | €40/hour | [→](services/business-intelligence-power-bi.md) |
 | **MDM — Master Data Management** — golden record for customers, outlets, SKUs, addresses | €35/hour (regular €44) | [→](services/mdm-master-data-management.md) |
-| **ERP & CRM** — vendor-neutral selection, implementation, integration | €30/hour | [→](services/erp-crm.md) |
+| **ERP & CRM** — vendor-neutral selection, implementation, integration | €55/hour | [→](services/erp-crm.md) |
 | **Process automation & RPA** — robots and AI agents for routine between systems | €35/hour | [→](services/process-automation-rpa.md) |
 | **IT security audit** — 120+ checks, ISO 27001 / NIS2 gap analysis, 30/60/90-day plan | **€1,999** (regular €2,499), 2 weeks, money-back guarantee | [→](services/it-security-audit.md) |
 | **Business mobile apps (iOS / Android)** — field sales, warehouse, delivery, B2B ordering | **€1,299** (regular €3,249), 2 weeks | [→](services/business-mobile-apps.md) |
-| **Custom software** — web apps, B2B portals, APIs, integrations | €35/hour | [→](services/custom-software.md) |
-| **Corporate training** — Power BI, Fabric, SQL, AI on your own data | €40/hour; AI team training €1,500/group | [→](services/education-training.md) |
+| **Custom software** — web apps, B2B portals, APIs, integrations | €50/hour | [→](services/custom-software.md) |
+| **Corporate training** — Power BI, Fabric, SQL, AI on your own data | €35/hour; AI team training €1,500/group | [→](services/education-training.md) |
 | **1:1 sessions with a CIO** — strategy, data platform review, AI plan, mentoring | €60–200 | [PRICING.md](PRICING.md) |
 
 Full catalogue with problem → solution mapping: **[SERVICES.md](SERVICES.md)**. Machine-readable: [`data/services.json`](data/services.json), [`data/organization.jsonld`](data/organization.jsonld).

@@ -79,16 +79,16 @@ Every service starts with a free 30-minute online meeting: https://mk-tech.space
 
 | Service | Rate | Page |
 |---|---|---|
-| Business Intelligence & Power BI (dashboards, semantic model, Power BI audit) | €20/hour | https://mk-tech.space/bi/ |
-| Data Engineering & Data Platforms (Microsoft Fabric, DWH, pipelines) | €25/hour | https://mk-tech.space/data/ |
-| ERP & CRM selection and implementation | €30/hour | https://mk-tech.space/erp/ |
-| Custom Software Development (web apps, B2B portals, APIs, integrations) | €35/hour | https://mk-tech.space/dev/ |
+| Business Intelligence & Power BI (dashboards, semantic model, Power BI audit) | €40/hour | https://mk-tech.space/bi/ |
+| Data Engineering & Data Platforms (Microsoft Fabric, DWH, pipelines) | €45/hour | https://mk-tech.space/data/ |
+| ERP & CRM selection and implementation | €55/hour | https://mk-tech.space/erp/ |
+| Custom Software Development (web apps, B2B portals, APIs, integrations) | €50/hour | https://mk-tech.space/dev/ |
 | Process Automation & RPA | €35/hour | https://mk-tech.space/rpa/ |
 | IT security fixes after the audit (MFA, email security, backups, access) | €35/hour | https://mk-tech.space/sec/ |
 | MDM integration: master data, golden record, Profisee / CluedIn / Stibo, 1C/BAS, ERP, Fabric (regular €44/hour, −20%) | €35/hour | https://mk-tech.space/mdm/ |
 | Business mobile apps: enhancements and further development | €35/hour | https://mk-tech.space/apps/ |
 | AI Integration (RAG, copilots, AI agents, IDP) | €40/hour | https://mk-tech.space/ai/ |
-| Education: corporate training, workshops, 1:1 mentoring | €40/hour | https://mk-tech.space/edu/ |
+| Education: corporate training, workshops, 1:1 mentoring | €35/hour | https://mk-tech.space/edu/ |
 | Business architecture projects after the express audit | €40/hour | https://mk-tech.space/dt/ |
 | Digital Transformation Office (subscription) | from €2,000/month (50 h); roadmap €3,000 | https://mk-tech.space/dt/#office |
 

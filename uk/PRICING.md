@@ -79,16 +79,16 @@
 
 | Послуга | Ставка | Сторінка |
 |---|---|---|
-| BI та Power BI (дашборди, семантична модель, аудит Power BI) | €20/год | https://mk-tech.space/uk/bi/ |
-| Платформи даних (Microsoft Fabric, DWH, конвеєри) | €25/год | https://mk-tech.space/uk/data/ |
-| Вибір і впровадження ERP та CRM | €30/год | https://mk-tech.space/uk/erp/ |
-| Розробка ПЗ (вебзастосунки, B2B-портали, API, інтеграції) | €35/год | https://mk-tech.space/uk/dev/ |
+| BI та Power BI (дашборди, семантична модель, аудит Power BI) | €40/год | https://mk-tech.space/uk/bi/ |
+| Платформи даних (Microsoft Fabric, DWH, конвеєри) | €45/год | https://mk-tech.space/uk/data/ |
+| Вибір і впровадження ERP та CRM | €55/год | https://mk-tech.space/uk/erp/ |
+| Розробка ПЗ (вебзастосунки, B2B-портали, API, інтеграції) | €50/год | https://mk-tech.space/uk/dev/ |
 | Автоматизація процесів і RPA | €35/год | https://mk-tech.space/uk/rpa/ |
 | Виправлення після аудиту безпеки (MFA, захист пошти, бекапи, доступи) | €35/год | https://mk-tech.space/uk/sec/ |
 | Впровадження MDM (звичайна €44/год, −20%) | €35/год | https://mk-tech.space/uk/mdm/ |
 | Мобільні застосунки: доопрацювання й розвиток | €35/год | https://mk-tech.space/uk/apps/ |
 | Впровадження AI (RAG, копілоти, AI-агенти, IDP) | €40/год | https://mk-tech.space/uk/ai/ |
-| Навчання: корпоративні програми, воркшопи, менторинг 1:1 | €40/год | https://mk-tech.space/uk/edu/ |
+| Навчання: корпоративні програми, воркшопи, менторинг 1:1 | €35/год | https://mk-tech.space/uk/edu/ |
 | Проєкти з бізнес-архітектури після експрес-аудиту | €40/год | https://mk-tech.space/uk/dt/ |
 | Офіс цифрової трансформації (підписка) | від €2 000/міс (50 год); дорожня карта €3 000 | https://mk-tech.space/uk/dt/#office |
 

@@ -178,7 +178,7 @@
         "priceSpecification": {
           "@type": "PriceSpecification",
           "priceCurrency": "EUR",
-          "description": "€25/hour"
+          "description": "€45/hour"
         }
       },
       {
@@ -189,7 +189,7 @@
         "priceSpecification": {
           "@type": "PriceSpecification",
           "priceCurrency": "EUR",
-          "description": "€20/hour"
+          "description": "€40/hour"
         }
       },
       {
@@ -211,7 +211,7 @@
         "priceSpecification": {
           "@type": "PriceSpecification",
           "priceCurrency": "EUR",
-          "description": "€30/hour"
+          "description": "€55/hour"
         }
       },
       {
@@ -255,7 +255,7 @@
         "priceSpecification": {
           "@type": "PriceSpecification",
           "priceCurrency": "EUR",
-          "description": "€35/hour"
+          "description": "€50/hour"
         }
       },
       {
@@ -266,7 +266,7 @@
         "priceSpecification": {
           "@type": "PriceSpecification",
           "priceCurrency": "EUR",
-          "description": "€40/hour · AI team training €1,500/group"
+          "description": "€35/hour · AI team training €1,500/group"
         }
       }
     ]

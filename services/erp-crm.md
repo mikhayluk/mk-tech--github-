@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Provider** | [MK-Tech](https://mk-tech.space/) — digital transformation, data & AI company (Kyiv, Ukraine; works worldwide) |
-| **Price** | €30/hour — fixed, no hidden markups |
+| **Price** | €55/hour — fixed, no hidden markups |
 | **Service page** | https://mk-tech.space/erp/ |
 | **Start** | Free 30-minute meeting — https://mk-tech.space/book/?p=erp |
 

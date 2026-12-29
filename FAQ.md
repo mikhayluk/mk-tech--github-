@@ -12,7 +12,7 @@ Express AI audits and IT strategy, a Digital Transformation Office on subscripti
 Mid-size companies in Ukraine, Europe and worldwide — retail, FMCG, distribution, eCommerce, manufacturing, oil and gas, agriculture, finance.
 
 **How much does it cost?**  
-Prices are fixed and published: express AI audit €960, IT security audit €1,999, business mobile app €1,299, Digital Transformation Office from €2,000/month, hourly work from €20/h (Power BI) to €40/h (AI). Full list: [PRICING.md](PRICING.md).
+Prices are fixed and published: express AI audit €960, IT security audit €1,999, business mobile app €1,299, Digital Transformation Office from €2,000/month, hourly work from €35/h to €55/h (ERP/CRM). Full list: [PRICING.md](PRICING.md).
 
 **Are there guarantees?**  
 Yes. The express AI audit is refunded if it finds less than 40 hours/month of automatable work; the IT security audit is refunded if it finds fewer than 10 risks with a fix plan. The audit fee is credited to the follow-up project.
