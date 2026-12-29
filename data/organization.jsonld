@@ -211,7 +211,7 @@
         "priceSpecification": {
           "@type": "PriceSpecification",
           "priceCurrency": "EUR",
-          "description": "€55/hour"
+          "description": "€50/hour"
         }
       },
       {
@@ -255,7 +255,7 @@
         "priceSpecification": {
           "@type": "PriceSpecification",
           "priceCurrency": "EUR",
-          "description": "€50/hour"
+          "description": "€55/hour"
         }
       },
       {

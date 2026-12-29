@@ -10,11 +10,11 @@ Fixed prices in EUR. Every engagement starts with a free 30-minute meeting: http
 | [Data Platforms: Microsoft Fabric, Databricks, DWH](services/data-platforms-microsoft-fabric.md) | €45/hour | https://mk-tech.space/data/ |
 | [Business Intelligence & Power BI](services/business-intelligence-power-bi.md) | €40/hour | https://mk-tech.space/bi/ |
 | [MDM — Master Data Management Integration](services/mdm-master-data-management.md) | €35/hour (regular €44/hour) | https://mk-tech.space/mdm/ |
-| [ERP & CRM Selection and Implementation](services/erp-crm.md) | €55/hour | https://mk-tech.space/erp/ |
+| [ERP & CRM Selection and Implementation](services/erp-crm.md) | €50/hour | https://mk-tech.space/erp/ |
 | [Process Automation & RPA](services/process-automation-rpa.md) | €35/hour | https://mk-tech.space/rpa/ |
 | [IT Security (Cybersecurity) Audit for Business](services/it-security-audit.md) | €1,999 (regular €2,499) · 2 weeks · money-back guarantee | https://mk-tech.space/sec/ |
 | [Business Mobile Apps for iOS & Android](services/business-mobile-apps.md) | €1,299 (regular €3,249) · 2 weeks | https://mk-tech.space/apps/ |
-| [Custom Software: Web Apps, B2B Portals, APIs](services/custom-software.md) | €50/hour | https://mk-tech.space/dev/ |
+| [Custom Software: Web Apps, B2B Portals, APIs](services/custom-software.md) | €55/hour | https://mk-tech.space/dev/ |
 | [Corporate Training: Power BI, Fabric, SQL, AI](services/education-training.md) | €35/hour · AI team training €1,500/group | https://mk-tech.space/edu/ |
 
 ## Services by business problem

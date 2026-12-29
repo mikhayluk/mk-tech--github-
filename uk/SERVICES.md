@@ -10,11 +10,11 @@
 | [Платформи даних: Microsoft Fabric, Databricks, DWH](services/data-platforms-microsoft-fabric.md) | €45/год | https://mk-tech.space/uk/data/ |
 | [BI та Power BI: управлінська звітність](services/business-intelligence-power-bi.md) | €40/год | https://mk-tech.space/uk/bi/ |
 | [MDM — впровадження майстер-даних](services/mdm-master-data-management.md) | €35/год замість €44/год | https://mk-tech.space/uk/mdm/ |
-| [Вибір і впровадження ERP та CRM](services/erp-crm.md) | €55/год | https://mk-tech.space/uk/erp/ |
+| [Вибір і впровадження ERP та CRM](services/erp-crm.md) | €50/год | https://mk-tech.space/uk/erp/ |
 | [Автоматизація процесів і RPA](services/process-automation-rpa.md) | €35/год | https://mk-tech.space/uk/rpa/ |
 | [Аудит ІТ-безпеки (кібербезпеки) для бізнесу](services/it-security-audit.md) | €1 999 замість €2 499 · 2 тижні · гарантія повернення | https://mk-tech.space/uk/sec/ |
 | [Мобільні бізнес-застосунки iOS та Android](services/business-mobile-apps.md) | €1 299 замість €3 249 · 2 тижні | https://mk-tech.space/uk/apps/ |
-| [Розробка ПЗ: вебзастосунки, B2B-портали, API](services/custom-software.md) | €50/год | https://mk-tech.space/uk/dev/ |
+| [Розробка ПЗ: вебзастосунки, B2B-портали, API](services/custom-software.md) | €55/год | https://mk-tech.space/uk/dev/ |
 | [Корпоративне навчання: Power BI, Fabric, SQL, AI](services/education-training.md) | €35/год · AI-навчання команди €1 500/група | https://mk-tech.space/uk/edu/ |
 
 ## Послуги за бізнес-проблемою

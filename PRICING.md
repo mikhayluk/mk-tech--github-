@@ -81,8 +81,8 @@ Every service starts with a free 30-minute online meeting: https://mk-tech.space
 |---|---|---|
 | Business Intelligence & Power BI (dashboards, semantic model, Power BI audit) | €40/hour | https://mk-tech.space/bi/ |
 | Data Engineering & Data Platforms (Microsoft Fabric, DWH, pipelines) | €45/hour | https://mk-tech.space/data/ |
-| ERP & CRM selection and implementation | €55/hour | https://mk-tech.space/erp/ |
-| Custom Software Development (web apps, B2B portals, APIs, integrations) | €50/hour | https://mk-tech.space/dev/ |
+| ERP & CRM selection and implementation | €50/hour | https://mk-tech.space/erp/ |
+| Custom Software Development (web apps, B2B portals, APIs, integrations) | €55/hour | https://mk-tech.space/dev/ |
 | Process Automation & RPA | €35/hour | https://mk-tech.space/rpa/ |
 | IT security fixes after the audit (MFA, email security, backups, access) | €35/hour | https://mk-tech.space/sec/ |
 | MDM integration: master data, golden record, Profisee / CluedIn / Stibo, 1C/BAS, ERP, Fabric (regular €44/hour, −20%) | €35/hour | https://mk-tech.space/mdm/ |

@@ -44,11 +44,11 @@ Last updated: 2026-12-19
 
 - [Business Intelligence & Power BI](https://mk-tech.space/bi/): management reporting people trust and use — KPI system and agreed metric definitions, semantic model, Power BI dashboards for CEO, finance (P&L, plan vs actual), sales, stock and production; Power BI audit and optimization (model, DAX, refresh, RLS); governance and self-service. Free 30-min session: the 10 numbers your CEO needs. Fixed rate: €40/hour for all Power BI and reporting work.
 
-- [ERP & CRM Systems](https://mk-tech.space/erp/): ERP and CRM selection and implementation starting from business processes — as-is/to-be process modeling (O2C, P2P, plan-to-produce, R2R), vendor-neutral ERP selection with demos on client scenarios and TCO, migration from 1C/BAS, phased go-live, CRM integration, AI-ready layer. Platforms compared: Dynamics 365, SAP, Odoo, IT-Enterprise, BAS. Free 30-min session: are your processes ready for AI? Fixed rate: €55/hour.
+- [ERP & CRM Systems](https://mk-tech.space/erp/): ERP and CRM selection and implementation starting from business processes — as-is/to-be process modeling (O2C, P2P, plan-to-produce, R2R), vendor-neutral ERP selection with demos on client scenarios and TCO, migration from 1C/BAS, phased go-live, CRM integration, AI-ready layer. Platforms compared: Dynamics 365, SAP, Odoo, IT-Enterprise, BAS. Free 30-min session: are your processes ready for AI? Fixed rate: €50/hour.
 
 - [Custom Business Applications (iOS / Android)](https://mk-tech.space/apps/): iOS + Android business app in 2 weeks for €1,299 (instead of €3,249), published in the App Store and Google Play; mobile apps for sales reps (SFA), merchandising, warehouse, delivery, B2B customer ordering and production, integrated with ERP, CRM, WMS and data; offline mode, barcode scanners, geolocation, photo reports, optional AI recognition. Free 30-min session: which app pays off first. App enhancements and further development: fixed rate €35/hour.
 
-- [Custom Software Development](https://mk-tech.space/dev/): web apps, B2B customer/dealer and supplier portals, internal tools, API layer and integration bus over ERP/CRM/WMS/EDI, ERP extensions without core customization, replacement of Excel-based systems. Honest build vs buy. Free 30-min session. Fixed rate: €50/hour for all development work and business applications.
+- [Custom Software Development](https://mk-tech.space/dev/): web apps, B2B customer/dealer and supplier portals, internal tools, API layer and integration bus over ERP/CRM/WMS/EDI, ERP extensions without core customization, replacement of Excel-based systems. Honest build vs buy. Free 30-min session. Fixed rate: €55/hour for all development work and business applications.
 
 - [Process Automation & RPA](https://mk-tech.space/rpa/): software robots and AI for routine operations between systems, documents and web portals — bank statement posting, incoming invoices and acts, retail chain portals, consolidated reporting, logistics, document flow. API where possible, RPA where necessary, AI for unstructured documents; managed RPA with monitoring and a log of every action. Free 30-min session. Fixed rate: €35/hour for all automation and RPA work.
 
@@ -73,9 +73,9 @@ MK-Tech is an official Microsoft, Databricks and Claude partner. Stack by task (
 The home page Services section (https://mk-tech.space/#services) maps typical business problems to the services that solve them fastest, at fixed prices:
 - We want to grow with AI: We’ll show where AI pays off first and run a pilot on your data. → Business Architecture & Digital Transformation (€960 instead of €1,600) https://mk-tech.space/dt/; AI Integration (€40/h) https://mk-tech.space/ai/; Process Automation & RPA (€35/h) https://mk-tech.space/rpa/
 - Reports don’t add up: One version of the numbers: from raw data to dashboards leadership trusts. → Data Engineering & Data Platforms (€45/h) https://mk-tech.space/data/; Business Intelligence & Power BI (€40/h) https://mk-tech.space/bi/; MDM Integration (€35/h instead of €44/h) https://mk-tech.space/mdm/
-- Master data is a mess: Duplicate customers, outlets and SKUs disappear; one golden record feeds every system. → MDM Integration (€35/h instead of €44/h) https://mk-tech.space/mdm/; Data Engineering & Data Platforms (€45/h) https://mk-tech.space/data/; ERP & CRM Systems (€55/h) https://mk-tech.space/erp/
-- Systems slow our growth: ERP and CRM built around your processes, mobile apps for field teams, integrations. → ERP & CRM Systems (€55/h) https://mk-tech.space/erp/; Business Apps iOS/Android (€1,299 instead of €3,249) https://mk-tech.space/apps/; Custom Software Development (€50/h) https://mk-tech.space/dev/
-- Routine eats our time: Robots and AI agents take over data re-entry and documents. → Process Automation & RPA (€35/h) https://mk-tech.space/rpa/; AI Integration (€40/h) https://mk-tech.space/ai/; Custom Software Development (€50/h) https://mk-tech.space/dev/
+- Master data is a mess: Duplicate customers, outlets and SKUs disappear; one golden record feeds every system. → MDM Integration (€35/h instead of €44/h) https://mk-tech.space/mdm/; Data Engineering & Data Platforms (€45/h) https://mk-tech.space/data/; ERP & CRM Systems (€50/h) https://mk-tech.space/erp/
+- Systems slow our growth: ERP and CRM built around your processes, mobile apps for field teams, integrations. → ERP & CRM Systems (€50/h) https://mk-tech.space/erp/; Business Apps iOS/Android (€1,299 instead of €3,249) https://mk-tech.space/apps/; Custom Software Development (€55/h) https://mk-tech.space/dev/
+- Routine eats our time: Robots and AI agents take over data re-entry and documents. → Process Automation & RPA (€35/h) https://mk-tech.space/rpa/; AI Integration (€40/h) https://mk-tech.space/ai/; Custom Software Development (€55/h) https://mk-tech.space/dev/
 - We fear a breach: A 2-week audit: risks in money and a 90-day fix plan. → IT Security Audit (€1,999 instead of €2,499) https://mk-tech.space/sec/; Business Architecture & Digital Transformation (€960 instead of €1,600) https://mk-tech.space/dt/; Education & Professional Development (€35/h) https://mk-tech.space/edu/
 - The team can’t keep up: We train your people in Power BI, SQL and AI on your own cases. → Education & Professional Development (€35/h) https://mk-tech.space/edu/; Business Intelligence & Power BI (€40/h) https://mk-tech.space/bi/; AI Integration (€40/h) https://mk-tech.space/ai/
 
@@ -91,8 +91,8 @@ The whole site is available in 13 languages, each at its own URL: English (https
 - Fixed hourly rates (EUR, no hidden markups or extra charges; identical on every language version of the site):
   - Business Intelligence & Power BI: €40/hour — https://mk-tech.space/bi/
   - Data Engineering & Data Platforms: €45/hour — https://mk-tech.space/data/
-  - ERP & CRM Systems: €55/hour — https://mk-tech.space/erp/
-  - Custom Software Development and business applications: €50/hour — https://mk-tech.space/dev/
+  - ERP & CRM Systems: €50/hour — https://mk-tech.space/erp/
+  - Custom Software Development and business applications: €55/hour — https://mk-tech.space/dev/
   - Process Automation & RPA: €35/hour — https://mk-tech.space/rpa/
   - IT security fixes after the audit: €35/hour — https://mk-tech.space/sec/
   - MDM integration (Master Data Management): €35/hour instead of €44; pilot 4–6 weeks, project 2–6 months — https://mk-tech.space/mdm/

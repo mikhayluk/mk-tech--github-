@@ -81,8 +81,8 @@
 |---|---|---|
 | BI и Power BI (дашборды, семантическая модель, аудит Power BI) | €40/час | https://mk-tech.space/ru/bi/ |
 | Платформы данных (Microsoft Fabric, DWH, конвейеры) | €45/час | https://mk-tech.space/ru/data/ |
-| Выбор и внедрение ERP и CRM | €55/час | https://mk-tech.space/ru/erp/ |
-| Разработка ПО (веб-приложения, B2B-порталы, API, интеграции) | €50/час | https://mk-tech.space/ru/dev/ |
+| Выбор и внедрение ERP и CRM | €50/час | https://mk-tech.space/ru/erp/ |
+| Разработка ПО (веб-приложения, B2B-порталы, API, интеграции) | €55/час | https://mk-tech.space/ru/dev/ |
 | Автоматизация процессов и RPA | €35/час | https://mk-tech.space/ru/rpa/ |
 | Исправления после аудита безопасности (MFA, защита почты, бэкапы, доступы) | €35/час | https://mk-tech.space/ru/sec/ |
 | Внедрение MDM (обычная €44/час, −20%) | €35/час | https://mk-tech.space/ru/mdm/ |

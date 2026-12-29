@@ -186,9 +186,9 @@
         "ru": "Выбор и внедрение ERP и CRM"
       },
       "price": {
-        "en": "€55/hour",
-        "uk": "€55/год",
-        "ru": "€55/час"
+        "en": "€50/hour",
+        "uk": "€50/год",
+        "ru": "€50/час"
       },
       "summary": {
         "en": "Vendor-neutral selection, implementation and integration of ERP and CRM; migration from 1C.",
@@ -298,9 +298,9 @@
         "ru": "Разработка ПО: веб-приложения, B2B-порталы, API"
       },
       "price": {
-        "en": "€50/hour",
-        "uk": "€50/год",
-        "ru": "€50/час"
+        "en": "€55/hour",
+        "uk": "€55/год",
+        "ru": "€55/час"
       },
       "summary": {
         "en": "Web apps, B2B portals, APIs and integrations for processes no boxed product covers.",
