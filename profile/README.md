@@ -82,7 +82,10 @@ Yuriy Mikhayluk (Юрій Михайлюк, Yurii Mykhailiuk) is the founder of 
 
 ## 📈 GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=mikhayluk&count_private=true&show_icons=true&theme=transparent&hide_border=true)
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mikhayluk&theme=default" alt="GitHub profile summary — mikhayluk" height="170">
+  <img src="https://streak-stats.demolab.com?user=mikhayluk&theme=transparent&hide_border=true" alt="GitHub contribution streak — mikhayluk" height="170">
+</p>
 
 ---
 
